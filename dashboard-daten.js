@@ -28,7 +28,9 @@ window.DASHBOARD_DATA = {
   upcoming: [
     { date: "06.12.2026", time: "14:15", opponent: "HSG Siebengebirge-Thomasberg", venue: "Auswärts", badge: "Letztes Spiel vor der Rückrunde", logo: "assets/hsg-siebengebirge.jpg" },
     { date: "12.12.2026", time: "15:00", opponent: "TSV Bayer Leverkusen", venue: "Auswärts", badge: "Rückrundenstart", logo: "assets/tsv-bayer-leverkusen.png" },
-    { date: "19.12.2026", time: "14:00", opponent: "TV Korschenbroich wB1", venue: "Heim", badge: "Heimspiel", logo: "assets/tv-korschenbroich.png" }
+    { date: "19.12.2026", time: "14:00", opponent: "TV Korschenbroich wB1", venue: "Heim", badge: "Heimspiel", logo: "assets/tv-korschenbroich.png" },
+    { date: "10.01.2027", time: "17:00", opponent: "Bonner JSG II", venue: "Auswärts", badge: "14. Spieltag", logo: "assets/bonner-jsg.png" },
+    { date: "23.01.2027", time: "14:00", opponent: "HSG Refrath/Hand", venue: "Heim", badge: "15. Spieltag", logo: "assets/hsg-refrath-hand.png" }
   ],
 
   nextMatchday: {
