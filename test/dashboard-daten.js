@@ -3,7 +3,7 @@
   Stand nach abgeschlossenem 8. Spieltag - 21.11.2026
 */
 window.DASHBOARD_DATA = {
-  updatedAt: "29.11.2026, 18:00 Uhr",
+  updatedAt: "23.11.2026, 06:44 Uhr",
   season: "2026/27",
   league: "Oberliga weibliche Jugend B",
   team: "SSG Wuppertal/HSV Wuppertal",
@@ -23,19 +23,19 @@ window.DASHBOARD_DATA = {
     goalsAgainst: 161
   },
 
-  focus: "Sechs Siege aus acht Spielen und auf Platz 3 vorgerückt. Nach dem klaren 29:12 gegen HC TV Rhede wartet mit Tabellenführer HC Gelpe/Strombach die nächste Topaufgabe. Kämpfen ist angeasgt!!!",
+  focus: "Mit dem 25:16-Heimsieg gegen Tschft. St. Tönis III beendet Wuppertal den 10. Spieltag erfolgreich und verbessert sich auf Platz 3. Als Nächstes geht es am 06.12. auswärts gegen HSG Siebengebirge-Thomasberg. Am 19.12. folgt das Topspiel gegen TV Korschenbroich wB1.",
 
   upcoming: [
-    { date: "06.12.2026", time: "14:15", opponent: "HSG Siebengebirge-Thomasberg", venue: "Auswärts", badge: "11. Spieltag", logo: "assets/hsg-siebengebirge.jpg" },
+    { date: "28.11.2026", time: "13:00", opponent: "HC Gelpe/Strombach", venue: "Auswärts", badge: "Tabellenführer · Platz 1", featured: "gold", logo: "assets/hc-gelpe-strombach.png" },
+    { date: "29.11.2026", time: "12:45", opponent: "Tschft. St. Tönis III", venue: "Heim", badge: "Doppelspiel-Wochenende", logo: "assets/st-toenis-iii.png" },
+    { date: "06.12.2026", time: "14:15", opponent: "HSG Siebengebirge-Thomasberg", venue: "Auswärts", badge: "Letztes Spiel vor der Rückrunde", logo: "assets/hsg-siebengebirge.jpg" },
     { date: "12.12.2026", time: "15:00", opponent: "TSV Bayer Leverkusen", venue: "Auswärts", badge: "Rückrundenstart", logo: "assets/tsv-bayer-leverkusen.png" },
-    { date: "19.12.2026", time: "14:00", opponent: "TV Korschenbroich wB1", venue: "Heim", badge: "Topspiel · Platz 2", featured: "gold", logo: "assets/tv-korschenbroich.png" },
-    { date: "10.01.2027", time: "17:00", opponent: "Bonner JSG II", venue: "Auswärts", badge: "Auswärtsspiel", logo: "assets/bonner-jsg.png" },
-    { date: "17.01.2027", time: "", opponent: "HSG Refrath/Hand", venue: "Heim", badge: "Heimspiel", logo: "assets/hsg-refrath-hand.png" }
+    { date: "19.12.2026", time: "14:00", opponent: "TV Korschenbroich wB1", venue: "Heim", badge: "Heimspiel", logo: "assets/tv-korschenbroich.png" }
   ],
 
   nextMatchday: {
-    number: 9,
-    label: "9./10 Spieltag · 28./29.11.2026",
+    number: 11,
+    label: "11. Spieltag · 05./06.12.2026",
     games: [
       { date: "28.11.2026", time: "12:30", home: "HSG Siebengebirge-Thomasberg", homeLogo: "assets/hsg-siebengebirge.jpg", away: "TV Issum", awayLogo: "assets/tv-issum.png", score: "" },
       { date: "28.11.2026", time: "13:00", home: "HC Gelpe/Strombach", homeLogo: "assets/hc-gelpe-strombach.png", away: "SSG Wuppertal/HSV Wuppertal", awayLogo: "assets/ssg-hsv-wuppertal.png", score: "", ourGame: true },
@@ -61,8 +61,7 @@ window.DASHBOARD_DATA = {
     { date: "10.10.2026", opponent: "TV Issum", venue: "Heim", scoreFor: 25, scoreAgainst: 17, halftime: "16:10" },
     { date: "07.11.2026", opponent: "Wald-Merscheider TV", venue: "Auswärts", scoreFor: 20, scoreAgainst: 13, halftime: "10:6" },
     { date: "14.11.2026", opponent: "Wermelskirchener TV", venue: "Auswärts", scoreFor: 25, scoreAgainst: 21, halftime: "" },
-    { date: "21.11.2026", opponent: "HC TV Rhede", venue: "Heim", scoreFor: 29, scoreAgainst: 12, halftime: "" },
-    { date: "29.11.2026", opponent: "Tschft. St. Tönis III", venue: "Heim", scoreFor: 25, scoreAgainst: 16, halftime: "" }
+    { date: "21.11.2026", opponent: "HC TV Rhede", venue: "Heim", scoreFor: 29, scoreAgainst: 12, halftime: "" }
   ],
 
   standings: [
