@@ -14,13 +14,13 @@ window.DASHBOARD_DATA = {
     position: 3,
     trend: 1,
     trendLabel: "▲ 1 Platz zum vorherigen Stand, Back on Podium",
-    played: 8,
-    wins: 6,
+    played: 10,
+    wins: 7,
     draws: 0,
-    losses: 2,
-    points: "12:4",
-    goalsFor: 189,
-    goalsAgainst: 161
+    losses: 3,
+    points: "14:6",
+    goalsFor: 238,
+    goalsAgainst: 206
   },
 
   focus: "Mit dem 25:16-Heimsieg gegen Tschft. St. Tönis III beendet Wuppertal den 10. Spieltag erfolgreich und verbessert sich auf Platz 3. Als Nächstes geht es am 06.12. auswärts gegen HSG Siebengebirge-Thomasberg. Am 19.12. folgt das Topspiel gegen TV Korschenbroich wB1.",
