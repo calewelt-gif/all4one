@@ -3,7 +3,7 @@
   Stand nach abgeschlossenem 10. Spieltag - 29.11.2026
 */
 window.DASHBOARD_DATA = {
-  updatedAt: "29.11.2026, 16:44 Uhr",
+  updatedAt: "29.11.2026, 17:44 Uhr",
   season: "2026/27",
   league: "Oberliga weibliche Jugend B",
   team: "SSG Wuppertal/HSV Wuppertal",
@@ -14,13 +14,13 @@ window.DASHBOARD_DATA = {
     position: 3,
     trend: 1,
     trendLabel: "▲ 1 Platz zum vorherigen Stand, Back on Podium",
-    played: 8,
-    wins: 6,
+    played: 10,
+    wins: 7,
     draws: 0,
-    losses: 2,
-    points: "12:4",
-    goalsFor: 189,
-    goalsAgainst: 161
+    losses: 3,
+    points: "14:6",
+    goalsFor: 238,
+    goalsAgainst: 206
   },
 
   focus: "Mit dem 25:16-Heimsieg gegen Tschft. St. Tönis III beendet Wuppertal den 10. Spieltag erfolgreich und verbessert sich auf Platz 3. Als Nächstes geht es am 06.12. auswärts gegen HSG Siebengebirge-Thomasberg. Am 19.12. folgt das Topspiel gegen TV Korschenbroich wB1.",
@@ -37,18 +37,12 @@ window.DASHBOARD_DATA = {
     number: 11,
     label: "11. Spieltag · 05./06.12.2026",
     games: [
-      { date: "28.11.2026", time: "12:30", home: "HSG Siebengebirge-Thomasberg", homeLogo: "assets/hsg-siebengebirge.jpg", away: "TV Issum", awayLogo: "assets/tv-issum.png", score: "" },
-      { date: "28.11.2026", time: "13:00", home: "HC Gelpe/Strombach", homeLogo: "assets/hc-gelpe-strombach.png", away: "SSG Wuppertal/HSV Wuppertal", awayLogo: "assets/ssg-hsv-wuppertal.png", score: "", ourGame: true },
-      { date: "28.11.2026", time: "14:00", home: "Wermelskirchener TV", homeLogo: "assets/wermelskirchener-tv.jpg", away: "HC TV Rhede", awayLogo: "assets/hc-tv-rhede.png", score: "" },
-      { date: "28.11.2026", time: "16:00", home: "TV Korschenbroich wB1", homeLogo: "assets/tv-korschenbroich.png", away: "Bonner JSG II", awayLogo: "assets/bonner-jsg.png", score: "" },
-      { date: "28.11.2026", time: "16:45", home: "Tschft. St. Tönis III", homeLogo: "assets/st-toenis-iii.png", away: "Wald-Merscheider TV", awayLogo: "assets/wald-merscheider-tv.png", score: "" },
-      { date: "28.11.2026", time: "17:30", home: "TSV Bayer Leverkusen", homeLogo: "assets/tsv-bayer-leverkusen.png", away: "HSG Refrath/Hand", awayLogo: "assets/hsg-refrath-hand.png", score: "" },
-      { date: "29.11.2026", time: "12:30", home: "TV Issum", homeLogo: "assets/tv-issum.png", away: "TSV Bayer Leverkusen", awayLogo: "assets/tsv-bayer-leverkusen.png", score: "" },
-      { date: "29.11.2026", time: "12:45", home: "SSG Wuppertal/HSV Wuppertal", homeLogo: "assets/ssg-hsv-wuppertal.png", away: "Tschft. St. Tönis III", awayLogo: "assets/st-toenis-iii.png", score: "", ourGame: true },
-      { date: "29.11.2026", time: "14:15", home: "Wald-Merscheider TV", homeLogo: "assets/wald-merscheider-tv.png", away: "HSG Siebengebirge-Thomasberg", awayLogo: "assets/hsg-siebengebirge.jpg", score: "" },
-      { date: "29.11.2026", time: "14:45", home: "HC TV Rhede", homeLogo: "assets/hc-tv-rhede.png", away: "HC Gelpe/Strombach", awayLogo: "assets/hc-gelpe-strombach.png", score: "" },
-      { date: "29.11.2026", time: "15:45", home: "HSG Refrath/Hand", homeLogo: "assets/hsg-refrath-hand.png", away: "TV Korschenbroich wB1", awayLogo: "assets/tv-korschenbroich.png", score: "" },
-      { date: "29.11.2026", time: "16:00", home: "Wermelskirchener TV", homeLogo: "assets/wermelskirchener-tv.jpg", away: "Bonner JSG II", awayLogo: "assets/bonner-jsg.png", score: "" }
+      { date: "05.12.2026", time: "13:00", home: "HC Gelpe/Strombach", homeLogo: "assets/hc-gelpe-strombach.png", away: "Wermelskirchener TV", awayLogo: "assets/wermelskirchener-tv.jpg", score: "" },
+      { date: "05.12.2026", time: "15:00", home: "TSV Bayer Leverkusen", homeLogo: "assets/tsv-bayer-leverkusen.png", away: "Wald-Merscheider TV", awayLogo: "assets/wald-merscheider-tv.png", score: "" },
+      { date: "05.12.2026", time: "19:30", home: "Bonner JSG II", homeLogo: "assets/bonner-jsg.png", away: "HSG Refrath/Hand", awayLogo: "assets/hsg-refrath-hand.png", score: "" },
+      { date: "06.12.2026", time: "13:30", home: "Tschft. St. Tönis III", homeLogo: "assets/st-toenis-iii.png", away: "HC TV Rhede", awayLogo: "assets/hc-tv-rhede.png", score: "" },
+      { date: "06.12.2026", time: "14:15", home: "HSG Siebengebirge-Thomasberg", homeLogo: "assets/hsg-siebengebirge.jpg", away: "SSG Wuppertal/HSV Wuppertal", awayLogo: "assets/ssg-hsv-wuppertal.png", score: "", ourGame: true },
+      { date: "06.12.2026", time: "17:15", home: "TV Korschenbroich wB1", homeLogo: "assets/tv-korschenbroich.png", away: "TV Issum", awayLogo: "assets/tv-issum.png", score: "" }
     ]
   },
   secondRoundStart: "12.12.2026",
@@ -61,7 +55,9 @@ window.DASHBOARD_DATA = {
     { date: "10.10.2026", opponent: "TV Issum", venue: "Heim", scoreFor: 25, scoreAgainst: 17, halftime: "16:10" },
     { date: "07.11.2026", opponent: "Wald-Merscheider TV", venue: "Auswärts", scoreFor: 20, scoreAgainst: 13, halftime: "10:6" },
     { date: "14.11.2026", opponent: "Wermelskirchener TV", venue: "Auswärts", scoreFor: 25, scoreAgainst: 21, halftime: "" },
-    { date: "21.11.2026", opponent: "HC TV Rhede", venue: "Heim", scoreFor: 29, scoreAgainst: 12, halftime: "" }
+    { date: "21.11.2026", opponent: "HC TV Rhede", venue: "Heim", scoreFor: 29, scoreAgainst: 12, halftime: "" },
+    { date: "28.11.2026", opponent: "HC Gelpe/Strombach", venue: "Auswärts", scoreFor: 24, scoreAgainst: 29, halftime: "" },
+    { date: "29.11.2026", opponent: "Tschft. St. Tönis III", venue: "Heim", scoreFor: 25, scoreAgainst: 16, halftime: "" }
   ],
 
   standings: [
