@@ -61,7 +61,9 @@ window.DASHBOARD_DATA = {
     { date: "10.10.2026", opponent: "TV Issum", venue: "Heim", scoreFor: 25, scoreAgainst: 17, halftime: "16:10" },
     { date: "07.11.2026", opponent: "Wald-Merscheider TV", venue: "Auswärts", scoreFor: 20, scoreAgainst: 13, halftime: "10:6" },
     { date: "14.11.2026", opponent: "Wermelskirchener TV", venue: "Auswärts", scoreFor: 25, scoreAgainst: 21, halftime: "" },
-    { date: "21.11.2026", opponent: "HC TV Rhede", venue: "Heim", scoreFor: 29, scoreAgainst: 12, halftime: "" }
+    { date: "21.11.2026", opponent: "HC TV Rhede", venue: "Heim", scoreFor: 29, scoreAgainst: 12, halftime: "" },
+    { date: "28.11.2026", opponent: "HC Gelpe/Strombach", venue: "Auswärts", scoreFor: 24, scoreAgainst: 29, halftime: "" },
+    { date: "29.11.2026", opponent: "Tschft. St. Tönis III", venue: "Heim", scoreFor: 25, scoreAgainst: 16, halftime: "" }
   ],
 
   standings: [
