@@ -1,9 +1,9 @@
 /*
   WOCHENTLICHE AKTUALISIERUNG
-  Stand nach abgeschlossenem 8. Spieltag - 21.11.2026
+  Stand nach abgeschlossenem 10. Spieltag - 29.11.2026
 */
 window.DASHBOARD_DATA = {
-  updatedAt: "23.11.2026, 06:44 Uhr",
+  updatedAt: "29.11.2026, 16:44 Uhr",
   season: "2026/27",
   league: "Oberliga weibliche Jugend B",
   team: "SSG Wuppertal/HSV Wuppertal",
@@ -13,7 +13,7 @@ window.DASHBOARD_DATA = {
   summary: {
     position: 3,
     trend: 1,
-    trendLabel: "▲ 1 Platz zum vorherigen Stand",
+    trendLabel: "▲ 1 Platz zum vorherigen Stand, Back on Podium",
     played: 8,
     wins: 6,
     draws: 0,
@@ -23,11 +23,9 @@ window.DASHBOARD_DATA = {
     goalsAgainst: 161
   },
 
-  focus: "Sechs Siege aus acht Spielen und auf Platz 3 vorgerückt. Nach dem klaren 29:12 gegen HC TV Rhede wartet mit Tabellenführer HC Gelpe/Strombach die nächste Topaufgabe. Kämpfen ist angeasgt!!!",
+  focus: "Mit dem 25:16-Heimsieg gegen Tschft. St. Tönis III beendet Wuppertal den 10. Spieltag erfolgreich und verbessert sich auf Platz 3. Als Nächstes geht es am 06.12. auswärts gegen HSG Siebengebirge-Thomasberg. Am 19.12. folgt das Topspiel gegen TV Korschenbroich wB1.",
 
   upcoming: [
-    { date: "28.11.2026", time: "13:00", opponent: "HC Gelpe/Strombach", venue: "Auswärts", badge: "Tabellenführer · Platz 1", featured: "gold", logo: "assets/hc-gelpe-strombach.png" },
-    { date: "29.11.2026", time: "12:45", opponent: "Tschft. St. Tönis III", venue: "Heim", badge: "Doppelspiel-Wochenende", logo: "assets/st-toenis-iii.png" },
     { date: "06.12.2026", time: "14:15", opponent: "HSG Siebengebirge-Thomasberg", venue: "Auswärts", badge: "Letztes Spiel vor der Rückrunde", logo: "assets/hsg-siebengebirge.jpg" },
     { date: "12.12.2026", time: "15:00", opponent: "TSV Bayer Leverkusen", venue: "Auswärts", badge: "Rückrundenstart", logo: "assets/tsv-bayer-leverkusen.png" },
     { date: "19.12.2026", time: "14:00", opponent: "TV Korschenbroich wB1", venue: "Heim", badge: "Heimspiel", logo: "assets/tv-korschenbroich.png" }
