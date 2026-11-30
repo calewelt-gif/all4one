@@ -11,6 +11,39 @@ window.DASHBOARD_DATA = {
  teamLogo: "assets/ssg-hsv-wuppertal.png",
  summary: { position: 3, trend: 1, trendLabel: "▲ 1 Platz zum vorherigen Stand, Back on Podium", played: 10, wins: 7, draws: 0, losses: 3, points: "14:6", goalsFor: 238, goalsAgainst: 206 },
  focus: "Mit dem 25:16-Heimsieg gegen Tschft. St. Tönis III beendet Wuppertal den 10. Spieltag erfolgreich und verbessert sich auf Platz 3. Als Nächstes geht es am 06.12. auswärts gegen HSG Siebengebirge-Thomasberg. Am 19.12. folgt das Topspiel gegen TV Korschenbroich wB1.",
+ place2Analysis: {
+  title: "Mission Platz 2",
+
+  summary:
+    "Platz 2 ist realistisch. Der Rückstand auf Korschenbroich beträgt aktuell nur zwei Punkte. Entscheidend sind ein Sieg zum Hinrundenabschluss gegen Siebengebirge und eine starke Rückrunde.",
+
+  target: "Zielmarke: 36:8 Punkte",
+
+  roundTarget:
+    "Rückrunde: 10 Siege, maximal 1 Niederlage",
+
+  decemberTarget:
+    "Siebengebirge, Leverkusen und Korschenbroich: 6:0 Punkte",
+
+  defenseTarget:
+    "Möglichst unter 22 Gegentore pro Spiel",
+
+  keyMatch: {
+    opponent: "TV Korschenbroich wB1",
+    date: "19.12.2026",
+    firstLeg: "19:24",
+    target: "Sieg, idealerweise +6 Tore"
+  },
+
+  keys: [
+    "Siebengebirge schlagen und mit 16:6 Punkten in die Rückrunde starten.",
+    "Zum Rückrundenstart gegen Leverkusen keine Punkte liegen lassen.",
+    "Korschenbroich am 19.12. zu Hause schlagen, idealerweise mit mindestens 6 Toren, um den direkten Vergleich zu drehen.",
+    "Gegen Rhede und Issum zusammen mindestens 3 von 4 Punkten holen.",
+    "Refrath nach Punkten hinter uns halten; das Rückspiel zu Hause gewinnen.",
+    "Auswärts stabiler werden und möglichst unter 22 Gegentoren bleiben."
+  ]
+},
  upcoming: [
  { date: "06.12.2026", time: "14:15", opponent: "HSG Siebengebirge-Thomasberg", venue: "Auswärts", badge: "Letztes Spiel vor der Rückrunde", logo: "assets/hsg-siebengebirge.jpg", scoutingUrl: "HSV_Wuppertal_Scouting_Siebengebirge.html", scoutingPassword: "all4one", scoutingTarget: "_blank" },
  { date: "12.12.2026", time: "15:00", opponent: "TSV Bayer Leverkusen", venue: "Auswärts", badge: "Rückrundenstart", logo: "assets/tsv-bayer-leverkusen.png" },
