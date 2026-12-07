@@ -17,7 +17,7 @@ window.DASHBOARD_DATA = {
   summary:
     "Nach dem 11. Spieltag bleibt Platz 2 direkt in Reichweite: Wuppertal steht mit 16:6 Punkten auf Platz 3, Korschenbroich mit 18:4 Punkten auf Platz 2. Der Rückstand beträgt zwei Punkte. Gleichzeitig ist Rhede mit 16:6 punktgleich, deshalb zÃ¤hlen jetzt sowohl die direkten Duelle als auch Konstanz in der Rückrunde.",
 
-  target: "Zielmarke: mindestens 36:8 Punkte Â· Nicht träuumen. Jagen.",
+  target: "Zielmarke: mindestens 36:8 Punkte · Nicht träuumen. Jagen.",
 
   roundTarget:
     "Restprogramm: möglichst 10 Siege, maximal 1 Niederlage · Jeder Spieltag ist ein Schritt Richtung Podium.",
