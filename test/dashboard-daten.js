@@ -1,176 +1,85 @@
-(() => {
-  "use strict";
+/*
+ WOCHENTLICHE AKTUALISIERUNG
+ Stand nach dem 11. Spieltag - 06.12.2026
+*/
+window.DASHBOARD_DATA = {
+ updatedAt: "07.12.2026, 12:10 Uhr",
+ season: "2026/27",
+ league: "Oberliga weibliche Jugend B",
+ team: "SSG Wuppertal/HSV Wuppertal",
+ sourceUrl: "https://www.handball.net/ligen/6140?phaseId=12424&season_id=2627",
+ teamLogo: "assets/ssg-hsv-wuppertal.png",
+ summary: { position: 3, trend: 0, trendLabel: "Platz 3 bestÃ¤tigt", played: 11, wins: 8, draws: 0, losses: 3, points: "16:6", goalsFor: 268, goalsAgainst: 219 },
+ focus: "Mit dem klaren 30:13-AuswÃ¤rtssieg bei HSG Siebengebirge-Thomasberg beendet Wuppertal den 11. Spieltag erfolgreich und bleibt auf Platz 3. Als NÃ¤chstes folgt der 12. Spieltag am 12.12. beim TSV Bayer Leverkusen. Am 19.12. wartet zu Hause das Topspiel gegen den Tabellenzweiten TV Korschenbroich wB1.",
+ place2Analysis: {
+  title: "Mission Platz 2 Â· Der Weg gehÃ¶rt uns",
 
-  const d = window.DASHBOARD_DATA;
+  summary:
+    "Nach dem 11. Spieltag bleibt Platz 2 direkt in Reichweite: Wuppertal steht mit 16:6 Punkten auf Platz 3, Korschenbroich mit 18:4 Punkten auf Platz 2. Der RÃ¼ckstand betrÃ¤gt zwei Punkte. Gleichzeitig ist Rhede mit 16:6 punktgleich, deshalb zÃ¤hlen jetzt sowohl die direkten Duelle als auch Konstanz in der RÃ¼ckrunde.",
 
-  if (!d) {
-    document.body.innerHTML = '<div class="empty-warning"><strong>Daten konnten nicht geladen werden.</strong><br>Bitte prüfen, ob die Datei <code>dashboard-daten.js</code> im gleichen Ordner wie <code>index.html</code> liegt.</div>';
-    return;
-  }
+  target: "Zielmarke: mindestens 36:8 Punkte Â· Nicht trÃ¤umen. Jagen.",
 
-  const $ = (id) => document.getElementById(id);
-  const esc = (v) => String(v ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const signed = (n) => (n > 0 ? `+${n}` : String(n));
-  const gd = d.summary.goalsFor - d.summary.goalsAgainst;
-  const trendClass = d.summary.trend > 0 ? "up" : d.summary.trend < 0 ? "down" : "flat";
-  const trendIcon = d.summary.trend > 0 ? "▲" : d.summary.trend < 0 ? "▼" : "●";
+  roundTarget:
+    "Restprogramm: mÃ¶glichst 10 Siege, maximal 1 Niederlage Â· Jeder Spieltag ist ein Schritt Richtung Podium.",
 
-  document.title = `${d.team} · Wochen-Dashboard`;
-  $("brand-logo").src = d.teamLogo;
-  $("hero-logo").src = "assets/hsvweiblichdamenB.png";
-  $("team-name").textContent = d.team;
-  $("season").textContent = `Saison ${d.season}`;
-  $("league").textContent = d.league;
-  $("updated").textContent = `Stand ${d.updatedAt}`;
-  $("source-link").href = d.sourceUrl;
-  $("footer-source").href = d.sourceUrl;
+  decemberTarget:
+    "Dezember-Ziel: Nach dem Sieg gegen Siebengebirge auch Leverkusen und Korschenbroich schlagen Â· 6:0 Punkte aus den drei Spielen Â· Drei Spiele. Drei Statements.",
 
-  $("kpis").innerHTML = [
-    ["Tabellenplatz", d.summary.position, `<span class="trend ${trendClass}">${trendIcon} ${esc(d.summary.trendLabel)}</span>`],
-    ["Bilanz", `${d.summary.wins}–${d.summary.losses}–${d.summary.draws}`, "Siege · Niederlagen · Unentschieden"],
-    ["Punkte", d.summary.points, `${d.summary.played} Spiele`],
-    ["Tore", `${d.summary.goalsFor}:${d.summary.goalsAgainst}`, `${signed(gd)} Tordifferenz`],
-    ["Nächstes Spiel", d.upcoming[0]?.date || "–", d.upcoming[0] ? `${esc(d.upcoming[0].time)} · ${esc(d.upcoming[0].venue)}` : "Noch kein Termin"]
-  ].map((x) => `<div class="kpi"><span class="label">${x[0]}</span><strong>${x[1]}</strong><span class="sub">${x[2]}</span></div>`).join("");
+  defenseTarget:
+    "MÃ¶glichst unter 22 Gegentore pro Spiel Â· Unsere Abwehr entscheidet, wie weit die Reise geht.",
 
-  const mission = d.place2Analysis || {
-    title: "Mission Platz 2",
-    summary: "Platz 2 ist realistisch. Entscheidend sind ein erfolgreicher Abschluss der Hinrunde und eine starke Rückrunde.",
-    target: "Zielmarke: 36:8 Punkte",
-    roundTarget: "Rückrunde: 10 Siege, maximal 1 Niederlage",
-    decemberTarget: "Siebengebirge, Leverkusen und Korschenbroich: 6:0 Punkte",
-    defenseTarget: "Möglichst unter 22 Gegentore pro Spiel",
-    keyMatch: { opponent: "TV Korschenbroich wB1", date: "19.12.2026", firstLeg: "19:24", target: "Sieg, idealerweise +6 Tore" },
-    keys: [
-      "Siebengebirge schlagen und mit 16:6 Punkten in die Rückrunde starten.",
-      "Zum Rückrundenstart gegen Leverkusen keine Punkte liegen lassen.",
-      "Korschenbroich am 19.12. zu Hause schlagen, idealerweise mit mindestens 6 Toren.",
-      "Gegen Rhede und Issum zusammen mindestens 3 von 4 Punkten holen.",
-      "Refrath nach Punkten hinter uns halten und das Rückspiel gewinnen.",
-      "Auswärts stabiler werden und möglichst unter 22 Gegentoren bleiben."
-    ]
-  };
+  keyMatch: {
+    opponent: "TV Korschenbroich wB1",
+    date: "19.12.2026",
+    firstLeg: "19:24",
+    target: "Sieg, idealerweise +6 Tore"
+  },
 
-  if ($("mission-title")) {
-    $("mission-title").textContent = `🎯 ${mission.title}`;
-    $("mission-summary").textContent = mission.summary;
-    $("mission-target").textContent = mission.target;
-    $("mission-round-target").textContent = mission.roundTarget;
-    $("mission-december").textContent = mission.decemberTarget;
-    $("mission-defense").textContent = mission.defenseTarget;
-
-    if (mission.keyMatch) {
-      $("mission-key-opponent").textContent = mission.keyMatch.opponent;
-      $("mission-key-date").textContent = mission.keyMatch.date;
-      $("mission-first-leg").textContent = mission.keyMatch.firstLeg;
-      $("mission-key-target").textContent = mission.keyMatch.target;
-    }
-
-    if ($("mission-steps") && Array.isArray(mission.keys)) {
-      $("mission-steps").innerHTML = mission.keys.map((step, index) => `
-        <div class="mission-step">
-          <span class="mission-step-number">${index + 1}</span>
-          <span>${esc(step)}</span>
-        </div>`).join("");
-    }
-  }
-
-  const next = d.upcoming[0];
-  if (next) {
-    $("next-game").innerHTML = `
-      <div class="side"><span class="eyebrow">Nächste Aufgabe</span><h3>${esc(next.date)} · ${esc(next.time)} Uhr</h3><div>${esc(next.venue)}</div></div>
-      <div class="vs"><strong>VS</strong>${esc(d.league)}</div>
-      <div class="side"><img src="${esc(next.logo)}" alt="Logo ${esc(next.opponent)}"><h3>${esc(next.opponent)}</h3></div>`;
-  }
-
-  $("fixtures").innerHTML = d.upcoming.map((g, i) => {
-    const fixtureLink = g.scoutingUrl || g.link;
-    const open = fixtureLink
-      ? `<a class="fixture fixture-link ${g.featured ? `featured-${esc(g.featured)}` : ""}" href="${esc(fixtureLink)}" target="_blank" rel="noopener noreferrer" aria-label="Spiel gegen ${esc(g.opponent)} – Scouting in neuem Tab öffnen">`
-      : `<article class="fixture ${g.featured ? `featured-${esc(g.featured)}` : ""}" aria-label="Spiel gegen ${esc(g.opponent)}">`;
-    const close = fixtureLink ? "</a>" : "</article>";
-    return `${open}
-      <div><span class="date">${esc(g.date)}</span><br><span class="time">${esc(g.time)} Uhr</span></div>
-      <img src="${esc(g.logo)}" alt="Logo ${esc(g.opponent)}">
-      <div class="opponent">${esc(g.opponent)}</div>
-      <span class="venue">${esc(g.venue)}</span>
-      <span class="badge">${esc(g.badge || (i === 0 ? "Nächste Aufgabe" : "Termin"))}</span>
-      ${close}`;
-  }).join("");
-
-  const md = d.nextMatchday;
-  if (md?.games) {
-    $("matchday-label").textContent = md.label;
-    $("matchday-games").innerHTML = md.games.map((g) => {
-      const matchLink = g.scoutingUrl || g.link;
-      const open = matchLink
-        ? `<a class="matchday-game matchday-game-link ${g.ourGame ? "our-match" : ""}" href="${esc(matchLink)}" target="_blank" rel="noopener noreferrer" aria-label="Scouting zum Spiel ${esc(g.home)} gegen ${esc(g.away)} öffnen">`
-        : `<article class="matchday-game ${g.ourGame ? "our-match" : ""}">`;
-      const close = matchLink ? "</a>" : "</article>";
-      return `${open}
-        <div class="matchday-date">${esc(g.date)}</div>
-        <div class="matchup">
-          <strong class="match-team home-team">${g.homeLogo ? `<img src="${esc(g.homeLogo)}" alt="">` : ""}<span>${esc(g.home)}</span></strong>
-          <span class="matchday-time">${esc(g.time)}<small>UHR</small></span>
-          <strong class="match-team away-team">${g.awayLogo ? `<img src="${esc(g.awayLogo)}" alt="">` : ""}<span>${esc(g.away)}</span></strong>
-        </div>
-        ${g.ourGame ? '<span class="our-badge">SSG/HSV</span>' : ""}
-      ${close}`;
-    }).join("");
-  }
-
-  $("round-date").textContent = d.secondRoundStart;
-  const last = d.results[d.results.length - 1];
-  const lastWin = last && last.scoreFor > last.scoreAgainst;
-  $("last-result").innerHTML = last ? `
-    <span class="eyebrow">Letztes Spiel · ${esc(last.date)}</span>
-    <h2>SSG/HSV – ${esc(last.opponent)}</h2>
-    <div class="scoreline"><span class="team-score">${last.scoreFor}</span><span class="colon">:</span><span class="team-score">${last.scoreAgainst}</span></div>
-    <div class="outcome">${lastWin ? "Sieg" : last.scoreFor === last.scoreAgainst ? "Unentschieden" : "Niederlage"} · Halbzeit ${esc(last.halftime || "–")} · ${esc(last.venue)}</div>
-    <div class="focus"><strong>Spielerinnen-Fokus</strong><br>${esc(d.focus)}</div>` : "<p>Noch keine Ergebnisse eingetragen.</p>";
-
-  const diffs = d.results.map((r) => r.scoreFor - r.scoreAgainst);
-  const max = Math.max(1, ...diffs.map(Math.abs));
-  $("diff-chart").innerHTML = d.results.map((r, i) => {
-    const diff = diffs[i];
-    const h = Math.max(5, Math.round(Math.abs(diff) / max * 88));
-    const opp = r.opponent.split(/\s+/).slice(0, 2).join(" ");
-    return `<div class="chart-item" title="${esc(r.date)}: ${esc(r.opponent)} ${signed(diff)}">
-      <div class="chart-positive">${diff >= 0 ? `<div class="bar" style="height:${h}%"></div><span class="bar-value" style="--h:${h}%">${signed(diff)}</span>` : ""}</div>
-      <div class="chart-negative">${diff < 0 ? `<div class="bar" style="height:${h}%"></div><span class="bar-value" style="--h:${h}%">${signed(diff)}</span>` : ""}</div>
-      <div class="chart-label"><strong>${esc(r.date.slice(0, 5))}</strong>${esc(opp)}</div>
-    </div>`;
-  }).join("");
-
-  $("results-list").innerHTML = d.results.slice().reverse().map((r) => {
-    const win = r.scoreFor > r.scoreAgainst;
-    const draw = r.scoreFor === r.scoreAgainst;
-    return `<div class="result-row">
-      <div class="date">${esc(r.date)}</div>
-      <div class="match">${esc(r.opponent)} <span class="where">· ${esc(r.venue)}</span></div>
-      <div class="score">${r.scoreFor}:${r.scoreAgainst}</div>
-      <div class="half">HZ ${esc(r.halftime || "–")}</div>
-      <div class="result-chip ${win ? "win" : draw ? "" : "loss"}">${win ? "S" : draw ? "U" : "N"}</div>
-    </div>`;
-  }).join("");
-
-  $("standings-body").innerHTML = d.standings.map((row) => {
-    const ours = row.team.toLowerCase() === d.team.toLowerCase();
-    return `<tr class="${ours ? "ours" : ""}">
-      <td class="pos">${row.pos}</td><td class="team-col">${esc(row.team)}${ours ? " · UNSER TEAM" : ""}</td>
-      <td>${row.played}</td><td><strong>${esc(row.points)}</strong></td><td>${esc(row.goals)}</td><td>${signed(row.diff)}</td>
-      <td>${row.wins}</td><td>${row.draws}</td><td>${row.losses}</td>
-      <td><div class="form">${row.form.map((f) => `<i class="${esc(f)}">${esc(f)}</i>`).join("")}</div></td>
-    </tr>`;
-  }).join("");
-
-  $("table-summary").innerHTML = `<span><strong>${esc(d.team)}</strong> · Platz ${d.summary.position}</span><span>${d.summary.played} Spiele · ${d.summary.points} Punkte · ${d.summary.goalsFor}:${d.summary.goalsAgainst} Tore · ${signed(gd)}</span><span class="legend">S = Sieg · U = Unentschieden · N = Niederlage</span>`;
-
-  const printButton = $("print-button");
-  if (printButton) {
-    printButton.addEventListener("click", (event) => {
-      event.preventDefault();
-      window.print();
-    });
-  }
-})();
+  keys: [
+    "Spieltag 11 erledigt: 30:13 bei Siebengebirge, jetzt 16:6 Punkte und Platz 3.",
+    "Am 12.12. bei Leverkusen nachlegen und den Druck auf Korschenbroich hochhalten.",
+    "SchlÃ¼sselspiel am 19.12.: Korschenbroich zu Hause schlagen. Bei einem Sieg wÃ¤re Platz 2 aus eigener Kraft greifbar; ideal sind mindestens 6 Tore Vorsprung, um das 19:24 aus dem Hinspiel im direkten Vergleich zu drehen.",
+    "Rhede ist mit 16:6 punktgleich: Im direkten Duell und gegen Issum zusammen mindestens 3 von 4 Punkten holen.",
+    "Refrath liegt mit 14:8 nur zwei Punkte zurÃ¼ck: Abstand halten und das RÃ¼ckspiel zu Hause gewinnen.",
+    "AuswÃ¤rts stabiler werden und mÃ¶glichst unter 22 Gegentoren bleiben.",
+    "Platz 2 wird nicht verschenkt. Wir holen ihn uns Spiel fÃ¼r Spiel.",
+    "Die Tabelle zeigt Platz 3. Unser Blick geht nach oben.",
+    "Wenn es eng wird, entscheidet nicht die Tabelle, sondern wer den nÃ¤chsten Ball unbedingt will.",
+    "Elf Spieltage liegen hinter uns. Die entscheidenden Geschichten werden jetzt geschrieben.",
+    "Gemeinsam verteidigen. Gemeinsam kÃ¤mpfen. Gemeinsam nach oben.",
+    "19.12. gegen Korschenbroich: Heimspiel. Topspiel. Unsere Chance, die TÃ¼r zu Platz 2 aufzustoÃŸen."
+  ]
+},
+ upcoming: [
+ { date: "12.12.2026", time: "15:00", opponent: "TSV Bayer Leverkusen", venue: "AuswÃ¤rts", badge: "12. Spieltag", logo: "assets/tsv-bayer-leverkusen.png" },
+ { date: "19.12.2026", time: "14:00", opponent: "TV Korschenbroich wB1", venue: "Heim", badge: "Topspiel Â· Platz 2", featured: "gold", logo: "assets/tv-korschenbroich.png" },
+ { date: "10.01.2027", time: "17:00", opponent: "Bonner JSG II", venue: "AuswÃ¤rts", badge: "14. Spieltag", logo: "assets/bonner-jsg.png" },
+ { date: "23.01.2027", time: "14:00", opponent: "HSG Refrath/Hand", venue: "Heim", badge: "15. Spieltag", logo: "assets/hsg-refrath-hand.png" },
+ { date: "31.01.2027", time: "12:00", opponent: "TV Issum", venue: "AuswÃ¤rts", badge: "16. Spieltag", logo: "assets/tv-issum.png" }
+ ],
+ nextMatchday: { number: 12, label: "12. Spieltag Â· 12./13.12.2026", games: [
+ { date: "12.12.2026", time: "15:00", home: "TSV Bayer Leverkusen", homeLogo: "assets/tsv-bayer-leverkusen.png", away: "SSG Wuppertal/HSV Wuppertal", awayLogo: "assets/ssg-hsv-wuppertal.png", score: "", ourGame: true },
+ { date: "12.12.2026", time: "15:00", home: "TV Korschenbroich wB1", homeLogo: "assets/tv-korschenbroich.png", away: "Wald-Merscheider TV", awayLogo: "assets/wald-merscheider-tv.png", score: "" },
+ { date: "12.12.2026", time: "17:00", home: "Tschft. St. TÃ¶nis III", homeLogo: "assets/st-toenis-iii.png", away: "HC Gelpe/Strombach", awayLogo: "assets/hc-gelpe-strombach.png", score: "" },
+ { date: "13.12.2026", time: "12:45", home: "HSG Refrath/Hand", homeLogo: "assets/hsg-refrath-hand.png", away: "Wermelskirchener TV", awayLogo: "assets/wermelskirchener-tv.jpg", score: "" },
+ { date: "13.12.2026", time: "14:30", home: "HSG Siebengebirge-Thomasberg", homeLogo: "assets/hsg-siebengebirge.jpg", away: "HC TV Rhede", awayLogo: "assets/hc-tv-rhede.png", score: "" },
+ { date: "13.12.2026", time: "17:30", home: "Bonner JSG II", homeLogo: "assets/bonner-jsg.png", away: "TV Issum", awayLogo: "assets/tv-issum.png", score: "" }
+ ]},
+ results: [
+ { date: "13.09.2026", opponent: "TSV Bayer Leverkusen", venue: "Heim", scoreFor: 21, scoreAgainst: 16, halftime: "15:6" }, { date: "19.09.2026", opponent: "TV Korschenbroich wB1", venue: "AuswÃ¤rts", scoreFor: 19, scoreAgainst: 24, halftime: "10:15" }, { date: "26.09.2026", opponent: "Bonner JSG II", venue: "Heim", scoreFor: 29, scoreAgainst: 24, halftime: "14:13" }, { date: "03.10.2026", opponent: "HSG Refrath/Hand", venue: "AuswÃ¤rts", scoreFor: 21, scoreAgainst: 34, halftime: "15:17" }, { date: "10.10.2026", opponent: "TV Issum", venue: "Heim", scoreFor: 25, scoreAgainst: 17, halftime: "16:10" }, { date: "07.11.2026", opponent: "Wald-Merscheider TV", venue: "AuswÃ¤rts", scoreFor: 20, scoreAgainst: 13, halftime: "10:6" }, { date: "14.11.2026", opponent: "Wermelskirchener TV", venue: "AuswÃ¤rts", scoreFor: 25, scoreAgainst: 21, halftime: "" }, { date: "21.11.2026", opponent: "HC TV Rhede", venue: "Heim", scoreFor: 29, scoreAgainst: 12, halftime: "" }, { date: "28.11.2026", opponent: "HC Gelpe/Strombach", venue: "AuswÃ¤rts", scoreFor: 24, scoreAgainst: 29, halftime: "" }, { date: "29.11.2026", opponent: "Tschft. St. TÃ¶nis III", venue: "Heim", scoreFor: 25, scoreAgainst: 16, halftime: "" }, { date: "06.12.2026", opponent: "HSG Siebengebirge-Thomasberg", venue: "AuswÃ¤rts", scoreFor: 30, scoreAgainst: 13, halftime: "" }
+ ],
+ standings: [
+ { pos: 1, team: "HC Gelpe/Strombach", played: 10, points: "20:0", goals: "314:202", diff: 112, wins: 10, draws: 0, losses: 0, form: ["S","S","S","S","S"] },
+ { pos: 2, team: "TV Korschenbroich wB1", played: 11, points: "18:4", goals: "253:200", diff: 53, wins: 9, draws: 0, losses: 2, form: ["S","S","S","N","S"] },
+ { pos: 3, team: "SSG Wuppertal/HSV Wuppertal", played: 11, points: "16:6", goals: "268:219", diff: 49, wins: 8, draws: 0, losses: 3, form: ["S","S","N","S","S"] },
+ { pos: 4, team: "HC TV Rhede", played: 11, points: "16:6", goals: "290:255", diff: 35, wins: 8, draws: 0, losses: 3, form: ["S","N","S","N","S"] },
+ { pos: 5, team: "TV Issum", played: 11, points: "14:8", goals: "257:236", diff: 21, wins: 7, draws: 0, losses: 4, form: ["N","S","S","S","N"] },
+ { pos: 6, team: "HSG Refrath/Hand", played: 11, points: "14:8", goals: "278:238", diff: 40, wins: 7, draws: 0, losses: 4, form: ["S","N","S","S","S"] },
+ { pos: 7, team: "TSV Bayer Leverkusen", played: 11, points: "10:12", goals: "243:257", diff: -14, wins: 5, draws: 0, losses: 6, form: ["N","S","N","N","S"] },
+ { pos: 8, team: "Tschft. St. TÃ¶nis III", played: 11, points: "8:14", goals: "229:233", diff: -4, wins: 4, draws: 0, losses: 7, form: ["N","N","S","N","N"] },
+ { pos: 9, team: "HSG Siebengebirge-Thomasberg", played: 11, points: "7:15", goals: "210:264", diff: -54, wins: 3, draws: 1, losses: 7, form: ["U","S","N","S","N"] },
+ { pos: 10, team: "Bonner JSG II", played: 11, points: "5:17", goals: "236:285", diff: -49, wins: 2, draws: 1, losses: 8, form: ["U","N","N","S","N"] },
+ { pos: 11, team: "Wermelskirchener TV", played: 10, points: "2:18", goals: "174:249", diff: -75, wins: 1, draws: 0, losses: 9, form: ["N","N","N","N","N"] },
+ { pos: 12, team: "Wald-Merscheider TV", played: 11, points: "0:22", goals: "185:299", diff: -114, wins: 0, draws: 0, losses: 11, form: ["N","N","N","N","N"] }
+ ]
+};
