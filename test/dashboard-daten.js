@@ -10,23 +10,23 @@ window.DASHBOARD_DATA = {
  sourceUrl: "https://www.handball.net/ligen/6140?phaseId=12424&season_id=2627",
  teamLogo: "assets/ssg-hsv-wuppertal.png",
  summary: { position: 3, trend: 0, trendLabel: "Platz 3 bestÃ¤tigt", played: 11, wins: 8, draws: 0, losses: 3, points: "16:6", goalsFor: 268, goalsAgainst: 219 },
- focus: "Mit dem klaren 30:13-AuswÃ¤rtssieg bei HSG Siebengebirge-Thomasberg beendet Wuppertal den 11. Spieltag erfolgreich und bleibt auf Platz 3. Als NÃ¤chstes folgt der 12. Spieltag am 12.12. beim TSV Bayer Leverkusen. Am 19.12. wartet zu Hause das Topspiel gegen den Tabellenzweiten TV Korschenbroich wB1.",
+ focus: "Mit dem klaren 30:13-Auswärtssieg bei HSG Siebengebirge-Thomasberg beendet Wuppertal den 11. Spieltag erfolgreich und bleibt auf Platz 3. Als Nächstes folgt der 12. Spieltag am 12.12. beim TSV Bayer Leverkusen. Am 19.12. wartet zu Hause das Topspiel gegen den Tabellenzweiten TV Korschenbroich wB1.",
  place2Analysis: {
-  title: "Mission Platz 2 Â· Der Weg gehÃ¶rt uns",
+  title: "Mission Platz 2 · Der Weg gehört uns",
 
   summary:
-    "Nach dem 11. Spieltag bleibt Platz 2 direkt in Reichweite: Wuppertal steht mit 16:6 Punkten auf Platz 3, Korschenbroich mit 18:4 Punkten auf Platz 2. Der RÃ¼ckstand betrÃ¤gt zwei Punkte. Gleichzeitig ist Rhede mit 16:6 punktgleich, deshalb zÃ¤hlen jetzt sowohl die direkten Duelle als auch Konstanz in der RÃ¼ckrunde.",
+    "Nach dem 11. Spieltag bleibt Platz 2 direkt in Reichweite: Wuppertal steht mit 16:6 Punkten auf Platz 3, Korschenbroich mit 18:4 Punkten auf Platz 2. Der Rückstand beträgt zwei Punkte. Gleichzeitig ist Rhede mit 16:6 punktgleich, deshalb zÃ¤hlen jetzt sowohl die direkten Duelle als auch Konstanz in der Rückrunde.",
 
-  target: "Zielmarke: mindestens 36:8 Punkte Â· Nicht trÃ¤umen. Jagen.",
+  target: "Zielmarke: mindestens 36:8 Punkte Â· Nicht träuumen. Jagen.",
 
   roundTarget:
-    "Restprogramm: mÃ¶glichst 10 Siege, maximal 1 Niederlage Â· Jeder Spieltag ist ein Schritt Richtung Podium.",
+    "Restprogramm: möglichst 10 Siege, maximal 1 Niederlage · Jeder Spieltag ist ein Schritt Richtung Podium.",
 
   decemberTarget:
-    "Dezember-Ziel: Nach dem Sieg gegen Siebengebirge auch Leverkusen und Korschenbroich schlagen Â· 6:0 Punkte aus den drei Spielen Â· Drei Spiele. Drei Statements.",
+    "Dezember-Ziel: Nach dem Sieg gegen Siebengebirge auch Leverkusen und Korschenbroich schlagen · 6:0 Punkte aus den drei Spielen · Drei Spiele. Drei Statements.",
 
   defenseTarget:
-    "MÃ¶glichst unter 22 Gegentore pro Spiel Â· Unsere Abwehr entscheidet, wie weit die Reise geht.",
+    "Möglichst unter 22 Gegentore pro Spiel · Unsere Abwehr entscheidet, wie weit die Reise geht.",
 
   keyMatch: {
     opponent: "TV Korschenbroich wB1",
@@ -38,16 +38,16 @@ window.DASHBOARD_DATA = {
   keys: [
     "Spieltag 11 erledigt: 30:13 bei Siebengebirge, jetzt 16:6 Punkte und Platz 3.",
     "Am 12.12. bei Leverkusen nachlegen und den Druck auf Korschenbroich hochhalten.",
-    "SchlÃ¼sselspiel am 19.12.: Korschenbroich zu Hause schlagen. Bei einem Sieg wÃ¤re Platz 2 aus eigener Kraft greifbar; ideal sind mindestens 6 Tore Vorsprung, um das 19:24 aus dem Hinspiel im direkten Vergleich zu drehen.",
+    "SchlÃ¼sselspiel am 19.12.: Korschenbroich zu Hause schlagen. Bei einem Sieg wüdre Platz 2 aus eigener Kraft greifbar; ideal sind mindestens 6 Tore Vorsprung, um das 19:24 aus dem Hinspiel im direkten Vergleich zu drehen.",
     "Rhede ist mit 16:6 punktgleich: Im direkten Duell und gegen Issum zusammen mindestens 3 von 4 Punkten holen.",
-    "Refrath liegt mit 14:8 nur zwei Punkte zurÃ¼ck: Abstand halten und das RÃ¼ckspiel zu Hause gewinnen.",
-    "AuswÃ¤rts stabiler werden und mÃ¶glichst unter 22 Gegentoren bleiben.",
-    "Platz 2 wird nicht verschenkt. Wir holen ihn uns Spiel fÃ¼r Spiel.",
+    "Refrath liegt mit 14:8 nur zwei Punkte zurück: Abstand halten und das RÃ¼ckspiel zu Hause gewinnen.",
+    "Auswärts stabiler werden und möglichst unter 22 Gegentoren bleiben.",
+    "Platz 2 wird nicht verschenkt. Wir holen ihn uns Spiel für Spiel.",
     "Die Tabelle zeigt Platz 3. Unser Blick geht nach oben.",
     "Wenn es eng wird, entscheidet nicht die Tabelle, sondern wer den nÃ¤chsten Ball unbedingt will.",
     "Elf Spieltage liegen hinter uns. Die entscheidenden Geschichten werden jetzt geschrieben.",
-    "Gemeinsam verteidigen. Gemeinsam kÃ¤mpfen. Gemeinsam nach oben.",
-    "19.12. gegen Korschenbroich: Heimspiel. Topspiel. Unsere Chance, die TÃ¼r zu Platz 2 aufzustoÃŸen."
+    "Gemeinsam verteidigen. Gemeinsam kämmpfen. Gemeinsam nach oben.",
+    "19.12. gegen Korschenbroich: Heimspiel. Topspiel. Unsere Chance, die Tür zu Platz 2 aufzustoßen."
   ]
 },
  upcoming: [
