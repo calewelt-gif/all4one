@@ -3,30 +3,30 @@
  Stand nach dem 11. Spieltag - 06.12.2026
 */
 window.DASHBOARD_DATA = {
- updatedAt: "07.12.2026, 11:57 Uhr",
+ updatedAt: "07.12.2026, 12:10 Uhr",
  season: "2026/27",
  league: "Oberliga weibliche Jugend B",
  team: "SSG Wuppertal/HSV Wuppertal",
  sourceUrl: "https://www.handball.net/ligen/6140?phaseId=12424&season_id=2627",
  teamLogo: "assets/ssg-hsv-wuppertal.png",
  summary: { position: 3, trend: 0, trendLabel: "Platz 3 bestätigt", played: 11, wins: 8, draws: 0, losses: 3, points: "16:6", goalsFor: 268, goalsAgainst: 219 },
- focus: "Mit dem klaren 30:13-Auswärtssieg bei HSG Siebengebirge-Thomasberg beendet Wuppertal den 11. Spieltag erfolgreich und bleibt auf Platz 3. Als Nächstes folgt am 12.12. der Rückrundenstart beim TSV Bayer Leverkusen. Am 19.12. wartet zu Hause das Topspiel gegen den Tabellenzweiten TV Korschenbroich wB1.",
+ focus: "Mit dem klaren 30:13-Auswärtssieg bei HSG Siebengebirge-Thomasberg beendet Wuppertal den 11. Spieltag erfolgreich und bleibt auf Platz 3. Als Nächstes folgt der 12. Spieltag am 12.12. beim TSV Bayer Leverkusen. Am 19.12. wartet zu Hause das Topspiel gegen den Tabellenzweiten TV Korschenbroich wB1.",
  place2Analysis: {
-  title: "Mission Platz 2",
+  title: "Mission Platz 2 · Der Weg gehört uns",
 
   summary:
-    "Platz 2 ist realistisch. Der Rückstand auf Korschenbroich beträgt weiterhin zwei Punkte. Nach dem klaren Sieg gegen Siebengebirge ist jetzt eine starke Rückrunde entscheidend.",
+    "Nach dem 11. Spieltag bleibt Platz 2 direkt in Reichweite: Wuppertal steht mit 16:6 Punkten auf Platz 3, Korschenbroich mit 18:4 Punkten auf Platz 2. Der Rückstand beträgt zwei Punkte. Gleichzeitig ist Rhede mit 16:6 punktgleich, deshalb zählen jetzt sowohl die direkten Duelle als auch Konstanz in der Rückrunde.",
 
-  target: "Zielmarke: 36:8 Punkte",
+  target: "Zielmarke: mindestens 36:8 Punkte · Nicht träumen. Jagen.",
 
   roundTarget:
-    "Rückrunde: 10 Siege, maximal 1 Niederlage",
+    "Restprogramm: möglichst 10 Siege, maximal 1 Niederlage · Jeder Spieltag ist ein Schritt Richtung Podium.",
 
   decemberTarget:
-    "Siebengebirge, Leverkusen und Korschenbroich: 6:0 Punkte",
+    "Dezember-Ziel: Nach dem Sieg gegen Siebengebirge auch Leverkusen und Korschenbroich schlagen · 6:0 Punkte aus den drei Spielen · Drei Spiele. Drei Statements.",
 
   defenseTarget:
-    "Möglichst unter 22 Gegentore pro Spiel",
+    "Möglichst unter 22 Gegentore pro Spiel · Unsere Abwehr entscheidet, wie weit die Reise geht.",
 
   keyMatch: {
     opponent: "TV Korschenbroich wB1",
@@ -36,16 +36,22 @@ window.DASHBOARD_DATA = {
   },
 
   keys: [
-    "Siebengebirge wurde geschlagen, Wuppertal startet mit 16:6 Punkten in die Rückrunde.",
-    "Zum Rückrundenstart gegen Leverkusen keine Punkte liegen lassen.",
-    "Korschenbroich am 19.12. zu Hause schlagen, idealerweise mit mindestens 6 Toren, um den direkten Vergleich zu drehen.",
-    "Gegen Rhede und Issum zusammen mindestens 3 von 4 Punkten holen.",
-    "Refrath nach Punkten hinter uns halten; das Rückspiel zu Hause gewinnen.",
-    "Auswärts stabiler werden und möglichst unter 22 Gegentoren bleiben."
+    "Spieltag 11 erledigt: 30:13 bei Siebengebirge, jetzt 16:6 Punkte und Platz 3.",
+    "Am 12.12. bei Leverkusen nachlegen und den Druck auf Korschenbroich hochhalten.",
+    "Schlüsselspiel am 19.12.: Korschenbroich zu Hause schlagen. Bei einem Sieg wäre Platz 2 aus eigener Kraft greifbar; ideal sind mindestens 6 Tore Vorsprung, um das 19:24 aus dem Hinspiel im direkten Vergleich zu drehen.",
+    "Rhede ist mit 16:6 punktgleich: Im direkten Duell und gegen Issum zusammen mindestens 3 von 4 Punkten holen.",
+    "Refrath liegt mit 14:8 nur zwei Punkte zurück: Abstand halten und das Rückspiel zu Hause gewinnen.",
+    "Auswärts stabiler werden und möglichst unter 22 Gegentoren bleiben.",
+    "Platz 2 wird nicht verschenkt. Wir holen ihn uns Spiel für Spiel.",
+    "Die Tabelle zeigt Platz 3. Unser Blick geht nach oben.",
+    "Wenn es eng wird, entscheidet nicht die Tabelle, sondern wer den nächsten Ball unbedingt will.",
+    "Elf Spieltage liegen hinter uns. Die entscheidenden Geschichten werden jetzt geschrieben.",
+    "Gemeinsam verteidigen. Gemeinsam kämpfen. Gemeinsam nach oben.",
+    "19.12. gegen Korschenbroich: Heimspiel. Topspiel. Unsere Chance, die Tür zu Platz 2 aufzustoßen."
   ]
 },
  upcoming: [
- { date: "12.12.2026", time: "15:00", opponent: "TSV Bayer Leverkusen", venue: "Auswärts", badge: "Rückrundenstart", logo: "assets/tsv-bayer-leverkusen.png" },
+ { date: "12.12.2026", time: "15:00", opponent: "TSV Bayer Leverkusen", venue: "Auswärts", badge: "12. Spieltag", logo: "assets/tsv-bayer-leverkusen.png" },
  { date: "19.12.2026", time: "14:00", opponent: "TV Korschenbroich wB1", venue: "Heim", badge: "Topspiel · Platz 2", featured: "gold", logo: "assets/tv-korschenbroich.png" },
  { date: "10.01.2027", time: "17:00", opponent: "Bonner JSG II", venue: "Auswärts", badge: "14. Spieltag", logo: "assets/bonner-jsg.png" },
  { date: "23.01.2027", time: "14:00", opponent: "HSG Refrath/Hand", venue: "Heim", badge: "15. Spieltag", logo: "assets/hsg-refrath-hand.png" },
