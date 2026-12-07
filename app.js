@@ -84,10 +84,11 @@
   }
 
   $("fixtures").innerHTML = d.upcoming.map((g, i) => {
-    const open = g.link
-      ? `<a class="fixture fixture-link ${g.featured ? `featured-${esc(g.featured)}` : ""}" href="${esc(g.link)}" target="_blank" rel="noopener noreferrer" aria-label="Spiel gegen ${esc(g.opponent)} – Scouting in neuem Tab öffnen">`
+    const fixtureLink = g.scoutingUrl || g.link;
+    const open = fixtureLink
+      ? `<a class="fixture fixture-link ${g.featured ? `featured-${esc(g.featured)}` : ""}" href="${esc(fixtureLink)}" target="_blank" rel="noopener noreferrer" aria-label="Spiel gegen ${esc(g.opponent)} – Scouting in neuem Tab öffnen">`
       : `<article class="fixture ${g.featured ? `featured-${esc(g.featured)}` : ""}" aria-label="Spiel gegen ${esc(g.opponent)}">`;
-    const close = g.link ? "</a>" : "</article>";
+    const close = fixtureLink ? "</a>" : "</article>";
     return `${open}
       <div><span class="date">${esc(g.date)}</span><br><span class="time">${esc(g.time)} Uhr</span></div>
       <img src="${esc(g.logo)}" alt="Logo ${esc(g.opponent)}">
@@ -100,8 +101,13 @@
   const md = d.nextMatchday;
   if (md?.games) {
     $("matchday-label").textContent = md.label;
-    $("matchday-games").innerHTML = md.games.map((g) => `
-      <article class="matchday-game ${g.ourGame ? "our-match" : ""}">
+    $("matchday-games").innerHTML = md.games.map((g) => {
+      const matchLink = g.scoutingUrl || g.link;
+      const open = matchLink
+        ? `<a class="matchday-game matchday-game-link ${g.ourGame ? "our-match" : ""}" href="${esc(matchLink)}" target="_blank" rel="noopener noreferrer" aria-label="Scouting zum Spiel ${esc(g.home)} gegen ${esc(g.away)} öffnen">`
+        : `<article class="matchday-game ${g.ourGame ? "our-match" : ""}">`;
+      const close = matchLink ? "</a>" : "</article>";
+      return `${open}
         <div class="matchday-date">${esc(g.date)}</div>
         <div class="matchup">
           <strong class="match-team home-team">${g.homeLogo ? `<img src="${esc(g.homeLogo)}" alt="">` : ""}<span>${esc(g.home)}</span></strong>
@@ -109,7 +115,8 @@
           <strong class="match-team away-team">${g.awayLogo ? `<img src="${esc(g.awayLogo)}" alt="">` : ""}<span>${esc(g.away)}</span></strong>
         </div>
         ${g.ourGame ? '<span class="our-badge">SSG/HSV</span>' : ""}
-      </article>`).join("");
+      ${close}`;
+    }).join("");
   }
 
   $("round-date").textContent = d.secondRoundStart;
