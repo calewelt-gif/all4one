@@ -38,7 +38,7 @@ window.DASHBOARD_DATA = {
   keys: [
     "Spieltag 11 erledigt: 30:13 bei Siebengebirge, jetzt 16:6 Punkte und Platz 3.",
     "Am 12.12. bei Leverkusen nachlegen und den Druck auf Korschenbroich hochhalten.",
-    "Schlüsselspiel am 19.12.: Korschenbroich zu Hause schlagen. Bei einem Sieg wäre Platz 2 aus eigener Kraft greifbar; ideal sind mindestens 6 Tore Vorsprung, um das 19:24 aus dem Hinspiel im direkten Vergleich zu drehen.",
+    "Schlüsselspiel am 19.12.: Korschenbroich zu Hause schlagen. Bei einem Sieg würde Platz 2 aus eigener Kraft greifbar; ideal sind mindestens 6 Tore Vorsprung, um das 19:24 aus dem Hinspiel im direkten Vergleich zu drehen.",
     "Rhede ist mit 16:6 punktgleich: Im direkten Duell und gegen Issum zusammen mindestens 3 von 4 Punkten holen.",
     "Refrath liegt mit 14:8 nur zwei Punkte zurück: Abstand halten und das Rückspiel zu Hause gewinnen.",
     "Auswärts stabiler werden und möglichst unter 22 Gegentoren bleiben.",
@@ -51,14 +51,14 @@ window.DASHBOARD_DATA = {
   ]
 },
  upcoming: [
- { date: "12.12.2026", time: "15:00", opponent: "TSV Bayer Leverkusen", venue: "Auswärts", badge: "12. Spieltag", logo: "assets/tsv-bayer-leverkusen.png" },
+ { date: "12.12.2026", time: "15:00", opponent: "TSV Bayer Leverkusen", venue: "Auswärts", badge: "12. Spieltag · Scouting", featured: "gold", logo: "assets/tsv-bayer-leverkusen.png", link: "HSV_Wuppertal_Scouting_Leverkusen.html", scoutingUrl: "HSV_Wuppertal_Scouting_Leverkusen.html", scoutingPassword: "all4one" },
  { date: "19.12.2026", time: "14:00", opponent: "TV Korschenbroich wB1", venue: "Heim", badge: "Topspiel · Platz 2", featured: "gold", logo: "assets/tv-korschenbroich.png" },
  { date: "10.01.2027", time: "17:00", opponent: "Bonner JSG II", venue: "Auswärts", badge: "14. Spieltag", logo: "assets/bonner-jsg.png" },
  { date: "23.01.2027", time: "14:00", opponent: "HSG Refrath/Hand", venue: "Heim", badge: "15. Spieltag", logo: "assets/hsg-refrath-hand.png" },
  { date: "31.01.2027", time: "12:00", opponent: "TV Issum", venue: "Auswärts", badge: "16. Spieltag", logo: "assets/tv-issum.png" }
  ],
  nextMatchday: { number: 12, label: "12. Spieltag · 12./13.12.2026", games: [
- { date: "12.12.2026", time: "15:00", home: "TSV Bayer Leverkusen", homeLogo: "assets/tsv-bayer-leverkusen.png", away: "SSG Wuppertal/HSV Wuppertal", awayLogo: "assets/ssg-hsv-wuppertal.png", score: "", ourGame: true },
+ { date: "12.12.2026", time: "15:00", home: "TSV Bayer Leverkusen", homeLogo: "assets/tsv-bayer-leverkusen.png", away: "SSG Wuppertal/HSV Wuppertal", awayLogo: "assets/ssg-hsv-wuppertal.png", score: "", ourGame: true, link: "HSV_Wuppertal_Scouting_Leverkusen.html", scoutingUrl: "HSV_Wuppertal_Scouting_Leverkusen.html", scoutingPassword: "all4one" },
  { date: "12.12.2026", time: "15:00", home: "TV Korschenbroich wB1", homeLogo: "assets/tv-korschenbroich.png", away: "Wald-Merscheider TV", awayLogo: "assets/wald-merscheider-tv.png", score: "" },
  { date: "12.12.2026", time: "17:00", home: "Tschft. St. Tönis III", homeLogo: "assets/st-toenis-iii.png", away: "HC Gelpe/Strombach", awayLogo: "assets/hc-gelpe-strombach.png", score: "" },
  { date: "13.12.2026", time: "12:45", home: "HSG Refrath/Hand", homeLogo: "assets/hsg-refrath-hand.png", away: "Wermelskirchener TV", awayLogo: "assets/wermelskirchener-tv.jpg", score: "" },
