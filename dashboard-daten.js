@@ -49,7 +49,10 @@ window.DASHBOARD_DATA = {
       "venue": "Heim",
       "badge": "13. Spieltag · Topspiel",
       "featured": "gold",
-      "logo": "assets/tv-korschenbroich.png"
+      "logo": "assets/tv-korschenbroich.png",
+      "link": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
+      "scoutingUrl": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
+      "scoutingPassword": "all4one"
     },
     {
       "date": "10.01.2027",
@@ -95,6 +98,9 @@ window.DASHBOARD_DATA = {
         "homeLogo": "assets/ssg-hsv-wuppertal.png",
         "away": "TV Korschenbroich wB1",
         "awayLogo": "assets/tv-korschenbroich.png",
+      "link": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
+      "scoutingUrl": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
+      "scoutingPassword": "all4one",
         "score": "",
         "ourGame": true
       }
