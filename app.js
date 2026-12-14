@@ -100,8 +100,10 @@
   const md = d.nextMatchday;
   if (md?.games) {
     $("matchday-label").textContent = md.label;
-    $("matchday-games").innerHTML = md.games.map((g) => `
-      <article class="matchday-game ${g.ourGame ? "our-match" : ""}">
+    $("matchday-games").innerHTML = md.games.map((g) => {
+      const tag = g.link ? "a" : "article";
+      const attrs = g.link ? ` href="${esc(g.link)}" target="_blank" rel="noopener noreferrer" aria-label="Scouting zum Spiel öffnen" style="display:block;color:inherit;text-decoration:none"` : "";
+      return `<${tag} class="matchday-game ${g.ourGame ? "our-match" : ""}"${attrs}>
         <div class="matchday-date">${esc(g.date)}</div>
         <div class="matchup">
           <strong class="match-team home-team">${g.homeLogo ? `<img src="${esc(g.homeLogo)}" alt="">` : ""}<span>${esc(g.home)}</span></strong>
@@ -109,7 +111,8 @@
           <strong class="match-team away-team">${g.awayLogo ? `<img src="${esc(g.awayLogo)}" alt="">` : ""}<span>${esc(g.away)}</span></strong>
         </div>
         ${g.ourGame ? '<span class="our-badge">SSG/HSV</span>' : ""}
-      </article>`).join("");
+      </${tag}>`;
+    }).join("");
   }
 
   const roundStartBlock = $("round-date")?.closest(".round-start") || $("round-date")?.parentElement;
