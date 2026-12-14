@@ -88,24 +88,44 @@ window.DASHBOARD_DATA = {
     }
   ],
   "nextMatchday": {
-    "number": 13,
-    "label": "13. Spieltag · 19./20.12.2026",
-    "games": [
-      {
-        "date": "19.12.2026",
-        "time": "14:00",
-        "home": "SSG Wuppertal/HSV Wuppertal",
-        "homeLogo": "assets/ssg-hsv-wuppertal.png",
-        "away": "TV Korschenbroich wB1",
-        "awayLogo": "assets/tv-korschenbroich.png",
-      "link": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
-      "scoutingUrl": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
-      "scoutingPassword": "all4one",
-        "score": "",
-        "ourGame": true
-      }
-    ]
-  },
+      "number": 13,
+      "label": "13. Spieltag · 19./20.12.2026",
+      "games": [
+        {
+          "date": "19.12.2026", "time": "14:00",
+          "home": "SSG Wuppertal/HSV Wuppertal", "homeLogo": "assets/ssg-hsv-wuppertal.png",
+          "away": "TV Korschenbroich wB1", "awayLogo": "assets/tv-korschenbroich.png",
+          "link": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
+          "scoutingUrl": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
+          "scoutingPassword": "all4one", "score": "", "ourGame": true
+        },
+        {
+          "date": "20.12.2026", "time": "11:00",
+          "home": "HC Gelpe/Strombach", "homeLogo": "assets/hc-gelpe-strombach.png",
+          "away": "HSG Siebengebirge-Thomasberg", "awayLogo": "assets/hsg-siebengebirge.jpg", "score": ""
+        },
+        {
+          "date": "20.12.2026", "time": "12:00",
+          "home": "TV Issum", "homeLogo": "assets/tv-issum.png",
+          "away": "HSG Refrath/Hand", "awayLogo": "assets/hsg-refrath-hand.png", "score": ""
+        },
+        {
+          "date": "20.12.2026", "time": "12:45",
+          "home": "Wald-Merscheider TV", "homeLogo": "assets/wald-merscheider-tv.png",
+          "away": "Bonner JSG II", "awayLogo": "assets/bonner-jsg.png", "score": ""
+        },
+        {
+          "date": "20.12.2026", "time": "14:00",
+          "home": "Wermelskirchener TV", "homeLogo": "assets/wermelskirchener-tv.jpg",
+          "away": "Tschft. St. Tönis III", "awayLogo": "assets/st-toenis-iii.png", "score": ""
+        },
+        {
+          "date": "20.12.2026", "time": "14:45",
+          "home": "HC TV Rhede", "homeLogo": "assets/hc-tv-rhede.png",
+          "away": "TSV Bayer Leverkusen", "awayLogo": "assets/tsv-bayer-leverkusen.png", "score": ""
+        }
+      ]
+    },
   "results": [
     {
       "date": "13.09.2026",
