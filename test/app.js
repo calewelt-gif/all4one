@@ -97,11 +97,12 @@
       ${close}`;
   }).join("");
 
+  // Scouting links in the next-matchday card use the same target as the fixture list.
   const md = d.nextMatchday;
   if (md?.games) {
     $("matchday-label").textContent = md.label;
     $("matchday-games").innerHTML = md.games.map((g) => `
-      <article class="matchday-game ${g.ourGame ? "our-match" : ""}">
+      ${g.link ? `<a class="matchday-game ${g.ourGame ? "our-match" : ""}" href="${esc(g.link)}" target="_blank" rel="noopener noreferrer" aria-label="Scouting zum Spiel ${esc(g.home)} gegen ${esc(g.away)} öffnen" style="display:block;color:inherit;text-decoration:none">` : `<article class="matchday-game ${g.ourGame ? "our-match" : ""}">`}
         <div class="matchday-date">${esc(g.date)}</div>
         <div class="matchup">
           <strong class="match-team home-team">${g.homeLogo ? `<img src="${esc(g.homeLogo)}" alt="">` : ""}<span>${esc(g.home)}</span></strong>
