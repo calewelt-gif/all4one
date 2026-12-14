@@ -1,4 +1,4 @@
-/* Stand nach dem 12. Spieltag */
+/* Stand nach dem 12. Spieltag · 14.12.2026; St. Tönis vs Gelpe ohne veröffentlichtes Ergebnis */
 window.DASHBOARD_DATA = {
   "updatedAt": "14.12.2026, 07:00 Uhr",
   "season": "2026/27",
@@ -98,11 +98,11 @@ window.DASHBOARD_DATA = {
         "homeLogo": "assets/ssg-hsv-wuppertal.png",
         "away": "TV Korschenbroich wB1",
         "awayLogo": "assets/tv-korschenbroich.png",
+      "link": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
+      "scoutingUrl": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
+      "scoutingPassword": "all4one",
         "score": "",
-        "ourGame": true,
-        "link": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
-        "scoutingUrl": "Scouting TV Korschenbroich wB1 - HSV Wuppertal.html",
-        "scoutingPassword": "all4one"
+        "ourGame": true
       }
     ]
   },
